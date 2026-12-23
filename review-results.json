@@ -1,1 +1,403 @@
-{"results":[],"cursor":0,"checked_at":null}
+{
+  "checked_at": "2026-12-23T08:27:15.193252+00:00",
+  "cursor": 12,
+  "total_urls": 35,
+  "batch_urls": 12,
+  "results": [
+    {
+      "id": 1028,
+      "status": "pending",
+      "reason": "既有審核／歷史／高風險，保留",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 101,
+      "status": "error",
+      "reason": "robots 不允許",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 98,
+      "status": "error",
+      "reason": "robots 不允許",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 97,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 96,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 95,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 89,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 88,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 87,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 86,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 85,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 84,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 83,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 82,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 81,
+      "status": "error",
+      "reason": "robots 不允許",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 80,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 79,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 78,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 74,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 71,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 70,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 69,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 68,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 67,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 64,
+      "status": "error",
+      "reason": "robots 不允許",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 61,
+      "status": "error",
+      "reason": "robots 不允許",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 59,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 58,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 56,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 55,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 54,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 53,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 51,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 50,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 49,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 47,
+      "status": "error",
+      "reason": "robots 不允許",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 45,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 44,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 43,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 42,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 40,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 39,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 38,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 37,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 36,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 35,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 34,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 33,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 26,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 25,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 24,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 23,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 22,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 21,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 20,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 19,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 18,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 17,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 16,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 15,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 14,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 13,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 12,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 11,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 10,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 9,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 8,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 7,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 6,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 5,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 3,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 2,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 1,
+      "status": "pending",
+      "reason": "缺少可查核來源或不在允許清單"
+    }
+  ]
+}
