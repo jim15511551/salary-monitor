@@ -1,8 +1,71 @@
 {
-  "checked_at": "2026-12-23T08:30:15.544414+00:00",
-  "cursor": 24,
-  "total_urls": 35,
+  "version": 3,
+  "checked_at": "2026-12-23T16:44:52.016837+08:00",
+  "cursor": 36,
+  "total_urls": 48,
   "batch_urls": 12,
+  "url_checks": {
+    "https://www.1111.com.tw/job/131299922/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/132095808/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/133084635/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/77329834/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/79403184/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/79585437/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/79586416/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/79656142/?agent=newsWeb": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/85210729/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/85215048/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/91225673/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/92268288/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    }
+  },
   "results": [
     {
       "id": 1028,
@@ -430,14 +493,14 @@
     {
       "id": 75,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 73,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
@@ -451,7 +514,7 @@
     {
       "id": 66,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
@@ -465,72 +528,108 @@
     {
       "id": 63,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 57,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 52,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 46,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 32,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 31,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 30,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 29,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 28,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     },
     {
       "id": 27,
       "status": "pending",
-      "reason": "缺少明確門市或地區",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 1023,
+      "status": "pending",
+      "reason": "歷史／高風險／已有審核，保留",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 100,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 77,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 62,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 4,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
     }
-  ]
+  ],
+  "discoveries": []
 }
