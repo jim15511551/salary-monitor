@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-23T08:27:15.193252+00:00",
-  "cursor": 12,
+  "checked_at": "2026-12-23T08:30:15.544414+00:00",
+  "cursor": 24,
   "total_urls": 35,
   "batch_urls": 12,
   "results": [
@@ -398,6 +398,139 @@
       "id": 1,
       "status": "pending",
       "reason": "缺少可查核來源或不在允許清單"
+    },
+    {
+      "id": 1022,
+      "status": "pending",
+      "reason": "既有審核／歷史／高風險，保留",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 91,
+      "status": "pending",
+      "reason": "職務需人工辨識",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 90,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 76,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 75,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 73,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 72,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 66,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 65,
+      "status": "pending",
+      "reason": "既有審核／歷史／高風險，保留",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 63,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 57,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 52,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 46,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 32,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 31,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 30,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 29,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 28,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 27,
+      "status": "pending",
+      "reason": "缺少明確門市或地區",
+      "checked": "2026-12-23",
+      "review": null
     }
   ]
 }
