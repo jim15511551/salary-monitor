@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "checked_at": "2026-12-23T16:44:52.016837+08:00",
-  "cursor": 36,
+  "checked_at": "2026-12-23T16:46:38.078755+08:00",
+  "cursor": 0,
   "total_urls": 48,
   "batch_urls": 12,
   "url_checks": {
@@ -61,6 +61,66 @@
       "reason": "已讀取"
     },
     "https://www.1111.com.tw/job/92268288/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/97360729/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/97461831/?agent=home_evca1_viewed_job": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/98740152/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.1111.com.tw/job/98966814/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.518.com.tw/job-GRX60D.html?a_id=22626&utm_source=518&utm_medium=article_recommendjob": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.518.com.tw/job-LgJZe9.html?rc=2": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.518.com.tw/job-LzBPqd.html?rc=1": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.matsuyafoods.com.tw/join/3/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.matsuyafoods.com.tw/join/5/": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.sukiya-jp.com.tw/recruit/crew/": {
+      "checked": "2026-12-23",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)"
+    },
+    "https://www.yes123.com.tw/wk_index/job.asp?job_id=20260813150423_5198435&p_id=20170218181944_54181892": {
+      "checked": "2026-12-23",
+      "status": "ok",
+      "reason": "已讀取"
+    },
+    "https://www.yes123.com.tw/wk_index/job.asp?p_id=20170218181944_54181892&job_id=20260813150438_31873458": {
       "checked": "2026-12-23",
       "status": "ok",
       "reason": "已讀取"
@@ -629,7 +689,88 @@
       "reason": "非單一結構化職缺",
       "checked": "2026-12-23",
       "review": null
+    },
+    {
+      "id": 1025,
+      "status": "pending",
+      "reason": "歷史／高風險／已有審核，保留",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 99,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 94,
+      "status": "pending",
+      "reason": "品牌未明確唯一",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 93,
+      "status": "pending",
+      "reason": "品牌未明確唯一",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 92,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 60,
+      "status": "pending",
+      "reason": "職務未明確或非門市職務",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 48,
+      "status": "pending",
+      "reason": "品牌未明確唯一",
+      "checked": "2026-12-23",
+      "review": null
+    },
+    {
+      "id": 41,
+      "status": "pending",
+      "reason": "非單一結構化職缺",
+      "checked": "2026-12-23",
+      "review": null
     }
   ],
-  "discoveries": []
+  "discoveries": [
+    {
+      "url": "https://www.518.com.tw/job-index.html",
+      "source": "https://www.518.com.tw/job-GRX60D.html?a_id=22626&utm_source=518&utm_medium=article_recommendjob",
+      "status": "pending",
+      "reason": "新職缺連結，尚未檢查"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GRX60D.html",
+      "source": "https://www.518.com.tw/job-GRX60D.html?a_id=22626&utm_source=518&utm_medium=article_recommendjob",
+      "status": "pending",
+      "reason": "新職缺連結，尚未檢查"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LgJZe9.html",
+      "source": "https://www.518.com.tw/job-LgJZe9.html?rc=2",
+      "status": "pending",
+      "reason": "新職缺連結，尚未檢查"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LzBPqd.html",
+      "source": "https://www.518.com.tw/job-LzBPqd.html?rc=1",
+      "status": "pending",
+      "reason": "新職缺連結，尚未檢查"
+    }
+  ]
 }
