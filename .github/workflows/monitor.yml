@@ -1,9 +1,10 @@
-name: Monitor and deploy Pages
+name: V7 Salary monitor and deploy
 on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '7 0 * * *'
+    - cron: '7 10 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,18 +25,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - if: github.event_name != 'push'
+      - name: Validate and refresh public data
+        env:
+          RUN_MODE: ${{ github.event_name == 'workflow_dispatch' && 'manual' || 'scheduled' }}
         run: |
-          python scripts/monitor.py
-          python scripts/review.py
+          python -m py_compile auto_update.py source_monitor.py
+          python auto_update.py
           git config user.name 'salary-monitor[bot]'
           git config user.email 'salary-monitor@users.noreply.github.com'
-          git add monitor.json review-results.json
-          git diff --cached --quiet || (git commit -m 'Update public source check' && git push)
+          git add auto-data.json
+          git diff --cached --quiet || (git commit -m 'V7 refresh public salary observations' && git push)
       - uses: actions/configure-pages@v5
       - run: |
           mkdir -p _site
-          cp index.html data.js monitor.json review-results.json _site/
+          cp index.html data.js auto-data.json _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
