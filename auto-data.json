@@ -1,0 +1,194 @@
+{
+  "rows": [],
+  "leads": [],
+  "checks": {
+    "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14841569&R2=11": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "d9b7cc7a07ea42bc47a5c26d182727adeb032c80b93ca39ea6405c42f5b03b51",
+      "changed_since": null
+    },
+    "https://job.taiwanjobs.gov.tw/internet/Index/JobDetail.aspx?EMPLOYER_ID=2210393&HIRE_ID=14835651&R2=15": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "e940c93de47cdf057268c45f10d7c5f06c8b31d304b171ff5941362b5b18d46b",
+      "changed_since": null
+    },
+    "https://job.taiwanjobs.gov.tw/internet/Index/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14777817&R2=15": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "dfcd3e7049358db2e94640820924c187b41f1578a803bc66be2aa094f5be5468",
+      "changed_since": null
+    },
+    "https://job.taiwanjobs.gov.tw/internet/Index/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14856231&R2=15": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "b90aec26555a99526806147a678196b48aa7ee225eb7ed9b82f9a1df95e7c629",
+      "changed_since": null
+    },
+    "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14841569&R2=11": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "b2f047bccf9a9076ca8cd21fb7a90ce04558ccdb8c7f45dc4031c5e3ccf51268",
+      "changed_since": null
+    },
+    "https://job.taiwanjobs.gov.tw/internet/jobwanted/JobOpeningDetail2.aspx?luk=1093474": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "The read operation timed out",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://okwork.gov.taipei/act/Act/12059/vacancies?page=44": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "HTTP Error 404: Not Found",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://okwork.gov.taipei/act/Act/12152/vacancies?page=1": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "HTTP Error 404: Not Found",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://tanji.104.com.tw/job/c842c51c-39f2-43f2-a748-52aec7bb06b1": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認：<urlopen error [Errno -2] Name or service not known>",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www-ws.gov.taipei/001/Upload/452/relfile/31811/9517938/61ddd75a-c204-4dbb-b737-c96360b510fe.pdf": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "HTTP Error 406: Not Acceptable",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/18oy4acw?jobsource=m_pt_cmprank&role=2": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/18oy4acw?page=2": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6bit7j?page=1": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6bit7j?page=3": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6bitgy?jobsource=joblist_r_cust": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6biyoj?jobsource=m_index_job_n": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6biyoj?page=2": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6biyoj?page=3": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://news.mcdonalds.com.tw/mcinfo/211900/index.html": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "HTTP Error 403: Forbidden",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/18p6x9mg?page=1": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/1a2x6bkiqh": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/company/azqoc4o": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.104.com.tw/job/88fn1": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "error",
+      "reason": "robots 無法確認 (HTTP 403)",
+      "hash": null,
+      "changed_since": null
+    },
+    "https://www.1111.com.tw/job/103760487/": {
+      "last_checked": "2026-12-24T08:15:00.494853+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "2162332ceb5ae49280b048fefed6db3dfa7638853e66fc49ff177fda8563529d",
+      "changed_since": null
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-12-24T08:15:00.494853+08:00",
+      "mode": "每日核心",
+      "source_count": 24,
+      "known_sources": 156,
+      "inbox_received": 0,
+      "new_leads": 0,
+      "rejected_inbox": 0,
+      "verified": 0,
+      "new_rows": 0,
+      "changes": 0,
+      "errors": 18,
+      "status": "partial",
+      "inbox_generated": ""
+    }
+  ],
+  "changes": [],
+  "version": 7,
+  "updated_at": "2026-12-24T08:15:00.494853+08:00"
+}
