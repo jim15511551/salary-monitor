@@ -35,10 +35,12 @@
     },
     {
       "url": "https://www.1111.com.tw/job/98965514/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/132482200/",
@@ -98,66 +100,84 @@
     },
     {
       "url": "https://www.1111.com.tw/job/98555382/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/98555378/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/98555377/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/98555373/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/97484585/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/97484576/",
       "status": "pending",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/97389713/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/97389642/",
-      "status": "pending",
+      "status": "error",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/92243993/",
       "status": "pending",
       "first_seen": "2026-12-24",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-25"
     },
     {
       "url": "https://www.1111.com.tw/job/92117936/",
@@ -1048,9 +1068,224 @@
       "reason": "非單一結構化職缺（清單／官網需人工）",
       "hash": "bed2c48ab445820f35301cb5467ff54801cf26c908ebf7d522b2b750e62f30ed",
       "changed_since": null
+    },
+    "https://www.1111.com.tw/job/92243993/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "05341308b0a20f6f835c549145d8ba574b09dd9e14529bda2fe7a35021837913",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/97389642/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/97389713/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/97484576/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "d624d7d118385a3fd5453f60fa4f21d0b8b4d8b7da7f960e2fc702e744506137",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/97484585/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/98555373/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/98555377/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/98555378/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/98555382/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/98965514/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133079357/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133079408/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133079412/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133083612/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133084635/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133089792/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/133098184/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/77329834/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/79403184/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/79403205/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/132778668/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/76387726/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/76779603/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/79008104/": {
+      "last_checked": "2026-12-25T16:38:35.084382+08:00",
+      "status": "error",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "hash": null,
+      "changed_since": null,
+      "grade": "D"
     }
   },
   "runs": [
+    {
+      "at": "2026-12-25T16:38:35.084382+08:00",
+      "mode": "每日核心",
+      "source_count": 24,
+      "known_sources": 156,
+      "inbox_received": 0,
+      "inbox_present": true,
+      "inbox_error": "",
+      "new_leads": 0,
+      "rejected_inbox": 0,
+      "verified": 0,
+      "new_rows": 0,
+      "changes": 0,
+      "errors": 22,
+      "status": "partial",
+      "inbox_generated": "",
+      "lead_grades": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 34
+      }
+    },
     {
       "at": "2026-12-25T13:46:03.605127+08:00",
       "mode": "每日核心",
@@ -1114,5 +1349,5 @@
   ],
   "changes": [],
   "version": 7,
-  "updated_at": "2026-12-25T13:46:03.605127+08:00"
+  "updated_at": "2026-12-25T16:38:35.084382+08:00"
 }
