@@ -73,6 +73,42 @@
       "notes": "公開起薪 48000 元；含津貼，48000起；升遷薪資不當作起薪上限",
       "effective": "",
       "unit": "monthly"
+    },
+    {
+      "url": "https://www.1111.com.tw/job/130264891/",
+      "brandId": 10,
+      "role": "儲備幹部",
+      "city": "台北市",
+      "title": "藏壽司餐飲儲備幹部",
+      "amount": 48000,
+      "rangeMax": null,
+      "unit": "monthly",
+      "effective": "",
+      "notes": "全台輪調含津貼，刊登11/23；78000為待遇上限，不視為起薪"
+    },
+    {
+      "url": "https://www.1111.com.tw/job/97360747/",
+      "brandId": 10,
+      "role": "儲備幹部",
+      "city": "新竹市",
+      "title": "藏壽司餐飲儲備幹部",
+      "amount": 48000,
+      "rangeMax": null,
+      "unit": "monthly",
+      "effective": "",
+      "notes": "12/23；全台輪調48000起，區域限定41000起，含津貼；升遷薪資另列"
+    },
+    {
+      "url": "https://www.1111.com.tw/job/97360797/",
+      "brandId": 10,
+      "role": "儲備幹部",
+      "city": "新竹市",
+      "title": "藏壽司餐飲儲備幹部",
+      "amount": null,
+      "rangeMax": null,
+      "unit": "monthly",
+      "effective": "",
+      "notes": "12/18；標題45000起但待遇欄41000至71000，口徑衝突待核對"
     }
   ]
 }
