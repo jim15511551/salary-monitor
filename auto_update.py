@@ -139,7 +139,9 @@ def run(today=None, inspector=inspect_url, mode=None):
    mismatch=lead['brandId']!=v['brandId'] or lead['role']!=v['role'] or (lead.get('amount') is not None and lead['amount']!=v['amount']) or (lead.get('rangeMax') is not None and lead['rangeMax']!=v['rangeMax']) or (lead.get('unit') and lead['unit']!=v['unit']) or (norm(lead.get('city')) in CITIES and norm(lead['city'])!=v['city']) or (get_date(lead.get('effective')) and get_date(lead['effective'])>today)
    if mismatch:v=None;res['candidate_mismatch']=True;res['reason']='搜尋線索與來源薪資／年度／職務／地區不吻合，需人工'
   if lead:
-   lead.update(status='approved' if v else 'error' if res['status']=='error' else 'pending',reason=res['reason'],checked=str(today))
+   lead.update(status='approved' if v else 'error' if res['status']=='error' else 'pending',grade='B' if v else 'D',reason=res['reason'],checked=str(today))
+  checks[u]['reason']=res['reason']
+  checks[u]['grade']='B' if v else 'D'
   for link in res.get('links',[]):
    link=clean_url(link)
    if link and link not in known and link not in leads and len(leads)<4000:
@@ -161,6 +163,7 @@ def run(today=None, inspector=inspect_url, mode=None):
   rows[nr['id']]=nr;approved+=1
   checks[u]['changed_since']=None
  runlog=dict(at=now.isoformat(),mode='週／月深度' if full else '每日核心',source_count=len(q),known_sources=len(known),inbox_received=len(incoming),inbox_present=inbox_path.exists(),inbox_error=inbox_error,new_leads=added_leads,rejected_inbox=rejected_inbox,verified=approved,new_rows=newrows,changes=changed,errors=errors,status='partial' if errors or inbox_error or not inbox_path.exists() or rejected_inbox or len(q)<len(known) or any(x.get('status')!='approved' for x in leads.values()) else 'complete',inbox_generated=str(inbox.get('generated_at') or '')[:40] if isinstance(inbox,dict) else '')
+ runlog['lead_grades']={g:sum(1 for x in leads.values() if x.get('grade','D')==g) for g in ('A','B','C','D')}
  state.update(version=7,updated_at=now.isoformat(),rows=list(rows.values()),leads=list(leads.values()),checks=checks,changes=changes,runs=([runlog]+state.get('runs',[]))[:100])
  write_json(path,state)
  print(json.dumps(runlog,ensure_ascii=False))
