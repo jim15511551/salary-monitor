@@ -1,1 +1,78 @@
-{"version":1,"generated_at":"","candidates":[]}
+{
+  "version": 1,
+  "generated_at": "2026-12-25",
+  "candidates": [
+    {
+      "brandId": 7,
+      "role": "一般正職",
+      "amount": 38000,
+      "rangeMax": 42000,
+      "city": "新北市",
+      "title": "大戶屋新莊宏匯外場正職",
+      "url": "https://www.1111.com.tw/job/132784182/",
+      "notes": "12/13；區站評核另有加薪，非儲備幹部",
+      "effective": "",
+      "unit": "monthly"
+    },
+    {
+      "brandId": 3,
+      "role": "儲備幹部",
+      "amount": null,
+      "rangeMax": null,
+      "city": "台北市",
+      "title": "松屋儲備幹部",
+      "url": "https://www.104.com.tw/company/1a2x6bkk9z",
+      "notes": "公開起薪 43000 元；2026年底前到職40000；2027起43000以上，雇主清單非單一職缺",
+      "effective": "2027-01-01",
+      "unit": "monthly"
+    },
+    {
+      "brandId": 9,
+      "role": "儲備店長",
+      "amount": 46000,
+      "rangeMax": 50500,
+      "city": "新北市",
+      "title": "壽司郎中和威力菁英專案",
+      "url": "https://www.1111.com.tw/job/133054008/",
+      "notes": "12/22；含優良表現獎勵，需主管經驗",
+      "effective": "",
+      "unit": "monthly"
+    },
+    {
+      "brandId": 9,
+      "role": "一般正職",
+      "amount": 44000,
+      "rangeMax": 48000,
+      "city": "台北市",
+      "title": "壽司郎館前路正職",
+      "url": "https://www.1111.com.tw/job/97461831/",
+      "notes": "12/12；待遇欄44000至48000，標題46000至48000，含特殊獎金",
+      "effective": "",
+      "unit": "monthly"
+    },
+    {
+      "brandId": 10,
+      "role": "儲備幹部",
+      "amount": null,
+      "rangeMax": null,
+      "city": "彰化縣",
+      "title": "藏壽司彰化區域輪調",
+      "url": "https://www.104.com.tw/jobs/apply/analysis/8k22f",
+      "notes": "公開起薪 41000 元；12/22應徵分析；含津貼，41000起，上限未知",
+      "effective": "",
+      "unit": "monthly"
+    },
+    {
+      "brandId": 10,
+      "role": "儲備幹部",
+      "amount": null,
+      "rangeMax": null,
+      "city": "",
+      "title": "藏壽司全台輪調",
+      "url": "https://www.104.com.tw/company/1a2x6biyoj",
+      "notes": "公開起薪 48000 元；含津貼，48000起；升遷薪資不當作起薪上限",
+      "effective": "",
+      "unit": "monthly"
+    }
+  ]
+}
