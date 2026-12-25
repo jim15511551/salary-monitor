@@ -92,18 +92,25 @@ def run(today=None, inspector=inspect_url, mode=None):
  seed=load_seed();brands={b['id'] for b in seed['brands']}
  path=ROOT/'auto-data.json';state=read_json(path,dict(rows=[],leads=[],checks={},runs=[],changes=[]))
  rows={r['id']:r for r in state.get('rows',[])};leads={x['url']:x for x in state.get('leads',[])};checks=state.get('checks',{});changes=state.get('changes',[])
- inbox=read_json(ROOT/'ai-inbox.json',{'candidates':[]})
+ inbox_path=ROOT/'ai-inbox.json'
+ inbox_error=''
+ try:
+  inbox=read_json(inbox_path,{'candidates':[]})
+  if not isinstance(inbox,dict) or not isinstance(inbox.get('candidates'),list):
+   raise ValueError('expected object with candidates list')
+ except (ValueError,OSError) as exc:
+  inbox_error=str(exc)[:180];inbox={'candidates':[]}
  incoming=inbox.get('candidates',[]) if isinstance(inbox,dict) else []
  if not isinstance(incoming,list):incoming=[]
  added_leads=0;rejected_inbox=0
- for x in incoming[:200]:
+ for x in incoming:
   c=normalize_candidate(x,brands)
   if not c:rejected_inbox+=1;continue
   u=c['url'];old=leads.get(u)
   # New amounts or source notes require another check; unchanged inbox is idempotent.
   if old is None:
    leads[u]={**c,'first_seen':str(today),'status':'pending','reason':'等待來源核對'};added_leads+=1
-  elif any(c[k]!=old.get(k) for k in ('amount','rangeMax','role','brandId','effective')):
+  elif any(c[k]!=old.get(k) for k in ('amount','rangeMax','role','brandId','effective','unit','city')):
    leads[u]={**old,**c,'status':'pending','reason':'搜尋線索內容不同，待複核','checked':''}
  # prioritize unverified leads and stale sources; daily includes a rotating non-core subset.
  known={}
@@ -112,7 +119,7 @@ def run(today=None, inspector=inspect_url, mode=None):
   if u:known.setdefault(u,set()).add(r['brandId'])
  core_urls=[u for u,b in known.items() if b&CORE];other_urls=[u for u in known if u not in core_urls]
  rank=lambda u:(checks.get(u,{}).get('last_checked',''),u)
- queue=sorted((u for u,x in leads.items() if x.get('status')!='approved' and (not x.get('checked') or (today-(get_date(x['checked']) or today)).days>=2)),key=rank)
+ queue=sorted((u for u,x in leads.items() if x.get('status')!='approved' and (not x.get('checked') or (today-(get_date(x['checked']) or today)).days>=2)),key=lambda u:(bool(leads[u].get('checked')),rank(u)))
  # total max 24 or 40, sized to bound runtime; retries rotate rather than starve rest.
  n=40 if full else 24; q=queue[:n//2]
  q+=sorted(core_urls,key=rank)[:(n-len(q))*3//4]
@@ -153,7 +160,7 @@ def run(today=None, inspector=inspect_url, mode=None):
   if nr['id'] not in rows:newrows+=1
   rows[nr['id']]=nr;approved+=1
   checks[u]['changed_since']=None
- runlog=dict(at=now.isoformat(),mode='週／月深度' if full else '每日核心',source_count=len(q),known_sources=len(known),inbox_received=len(incoming),new_leads=added_leads,rejected_inbox=rejected_inbox,verified=approved,new_rows=newrows,changes=changed,errors=errors,status='partial' if errors or rejected_inbox or len(q)<len(known) or any(x.get('status')!='approved' for x in leads.values()) else 'complete',inbox_generated=str(inbox.get('generated_at') or '')[:40] if isinstance(inbox,dict) else '')
+ runlog=dict(at=now.isoformat(),mode='週／月深度' if full else '每日核心',source_count=len(q),known_sources=len(known),inbox_received=len(incoming),inbox_present=inbox_path.exists(),inbox_error=inbox_error,new_leads=added_leads,rejected_inbox=rejected_inbox,verified=approved,new_rows=newrows,changes=changed,errors=errors,status='partial' if errors or inbox_error or not inbox_path.exists() or rejected_inbox or len(q)<len(known) or any(x.get('status')!='approved' for x in leads.values()) else 'complete',inbox_generated=str(inbox.get('generated_at') or '')[:40] if isinstance(inbox,dict) else '')
  state.update(version=7,updated_at=now.isoformat(),rows=list(rows.values()),leads=list(leads.values()),checks=checks,changes=changes,runs=([runlog]+state.get('runs',[]))[:100])
  write_json(path,state)
  print(json.dumps(runlog,ensure_ascii=False))
