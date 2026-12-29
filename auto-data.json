@@ -3535,71 +3535,91 @@
       "url": "https://www.1111.com.tw/job/130410442/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/130410166/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/130410040/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/130409970/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/130409449/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/130409372/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/113087494/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/113017472/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/112942578/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/103832535/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/132225888/",
@@ -3668,15 +3688,19 @@
       "url": "https://www.1111.com.tw/job/131932528/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     },
     {
       "url": "https://www.1111.com.tw/job/130400382/",
       "status": "pending",
       "first_seen": "2026-12-29",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-29"
     }
   ],
   "checks": {
@@ -4089,25 +4113,28 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/113062429/": {
-      "last_checked": "2026-12-24T08:15:37.315278+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "fa5777bb85a5b4a0184ba5fa0f077442a8bea3d872e387204edf5e30b375e85c",
-      "changed_since": null
+      "hash": "780bdf419208795256346b7da4a726dac415f19d79df52f7af9640ff5cc80f9c",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/113086256": {
-      "last_checked": "2026-12-24T08:15:37.315278+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "error",
       "reason": "HTTP Error 301: Moved Permanently",
       "hash": null,
-      "changed_since": null
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/113088435/": {
-      "last_checked": "2026-12-24T08:15:37.315278+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "5ed8ec8f97dd8c9ef56002312f76b4983b960e89863d2fe5f4487e60e7eb7769",
-      "changed_since": null
+      "hash": "b4d5d579f215688df2bcb686ac15c9e5ed9af8ce60a785cb4bdf8db1d7d9419c",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/131949527/": {
       "last_checked": "2026-12-27T00:16:50.220328+08:00",
@@ -4286,46 +4313,52 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/113131542/": {
-      "last_checked": "2026-12-25T01:13:30.677789+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "4758872c1a0d12f2468451be8c3f0aa044b2f45c606718a5367c5748204d98a6",
-      "changed_since": null
+      "hash": "be3829ab52bbc1c4690a66ccc9693e49df118f6cce75fe6ac529b77fe354592e",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/130182750/": {
-      "last_checked": "2026-12-25T01:13:30.677789+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "4f4dbed83a84081dbfc6fedbf85ba4499230fef6e2a2059369c2e626da9b1afc",
-      "changed_since": null
+      "hash": "63192205e5bdfd2103b23625dd2ae0bfbf4b09872c9db7901b8fe4802f91ed25",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/130205258/": {
-      "last_checked": "2026-12-25T01:13:30.677789+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "9848f4e165fa644a172941042c167fbe235c9c651506dcc3705395a06ac3138f",
-      "changed_since": null
+      "hash": "d962cc29d9b141fd1c75ecd99657f9859d6e9b4592a5e6d027b53ac4d6612b18",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/130226730": {
-      "last_checked": "2026-12-25T01:13:30.677789+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "error",
       "reason": "HTTP Error 301: Moved Permanently",
       "hash": null,
-      "changed_since": null
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/130271186/": {
-      "last_checked": "2026-12-25T01:13:30.677789+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "13c85a77f98acd0e451e4c358d1fb04306cc58a78f2317d2c415ed6647246701",
-      "changed_since": null
+      "hash": "f7b0f697a820508578baffb6571629b2f28ea2ccfa592897938680f2e897cf94",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/130335757/": {
-      "last_checked": "2026-12-25T01:13:30.677789+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "69e9e1d1a5836816b410d010a7b8330f5269dd732fac7cd182c061830c1a4488",
-      "changed_since": null
+      "hash": "6226d36e5f12fe3747e56c6ad5f0a7da2726c2e2a52c65623c5f542a4871561e",
+      "changed_since": null,
+      "grade": "D"
     },
     "https://www.1111.com.tw/job/130452095/": {
       "last_checked": "2026-12-25T01:13:30.677789+08:00",
@@ -4728,10 +4761,10 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/79008104/": {
-      "last_checked": "2026-12-25T16:38:35.084382+08:00",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "hash": null,
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "325d7d70e5fcfbf81539d45d8ec6908d11ff48c03bd254be7ac490beaa554b81",
       "changed_since": null,
       "grade": "D"
     },
@@ -4880,18 +4913,18 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/79573487/": {
-      "last_checked": "2026-12-26T01:12:59.525875+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "bad9dd1384ee18acf2583c361085240d7263cf241cbf52b2d73b20d7c4471796",
+      "hash": "e45c2ea2e7dd3b64ad2046557f7c986b9782165a335ea19b9709515cfcf36669",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/79573896/": {
-      "last_checked": "2026-12-26T01:12:59.525875+08:00",
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "cc06da635afee089991b929f0907a32e870d292328df60d9d859fc4597cf4a2d",
+      "hash": "c5739d2318d4d858e515c769963da2ce9d16366e80348719a6d4abd08cc1e018",
       "changed_since": null,
       "grade": "D"
     },
@@ -5678,9 +5711,128 @@
       "hash": "59b579e616376c23b5c9ac5ae79c65c8885380867512b5d7b9a8b5bc96a8dc62",
       "changed_since": null,
       "grade": "D"
+    },
+    "https://www.1111.com.tw/job/103832535/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "11cd33cce4e3d932e1a9284b3cf9a041f0d61ca541198559a05b2dbb40ea757b",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/112942578/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "9aff80517414a1154c5d8f7060fb07f44686638ecba510e2b219de7591cff89a",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/113017472/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "d0181c9bd65f5e855f430b2b5387f35d24f832d068d212b20ee90acf7013fb77",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/113087494/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "9c4059f90fe17b2fa1d3b7c5aedb4b4650e50f619ad5939af8d085034b41ecf8",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130400382/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "06b1f54b64a7a9f67346093a86b0dc810ff3d71f860de53a3bb40a614a919227",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130409372/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "6d1154737aa05a4c22a48c7ce1def899db316367e44ebee732f66cb9c599e596",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130409449/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "6a36d23abf86bdaabbe64d9237cb9cd0df35fada98e9d55c6b1abbb21c6872bb",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130409970/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "3226f0af865ac309fa08a2ba348db0b45736360e7efc5a117e6614c75391274e",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130410040/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "810122ef6885f4873400cf80c4840020426ade909fe254e199348f5635126a4d",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130410166/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "bf6c2a04ac7ca223753e014891664032ba8d7ebf56b9c89f9dfa7512f1cff9ee",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/130410442/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "cdc611602b0621d2784f2a38a9c747e66ce8862e7cf6873aba2dc675477b71b3",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.1111.com.tw/job/131932528/": {
+      "last_checked": "2026-12-29T14:56:35.177781+08:00",
+      "status": "ok",
+      "reason": "非單一結構化職缺（清單／官網需人工）",
+      "hash": "481dac914273d548784564ff8a61fd0a788f111d6512234712dc9c408bee6c91",
+      "changed_since": null,
+      "grade": "D"
     }
   },
   "runs": [
+    {
+      "at": "2026-12-29T14:56:35.177781+08:00",
+      "mode": "每日核心",
+      "source_count": 24,
+      "known_sources": 156,
+      "inbox_received": 0,
+      "inbox_present": true,
+      "inbox_error": "",
+      "new_leads": 0,
+      "rejected_inbox": 0,
+      "verified": 0,
+      "new_rows": 0,
+      "changes": 0,
+      "errors": 2,
+      "status": "partial",
+      "inbox_generated": "",
+      "lead_grades": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 499
+      }
+    },
     {
       "at": "2026-12-29T04:45:35.159547+08:00",
       "mode": "每日核心",
@@ -5928,5 +6080,5 @@
   ],
   "changes": [],
   "version": 7,
-  "updated_at": "2026-12-29T04:45:35.159547+08:00"
+  "updated_at": "2026-12-29T14:56:35.177781+08:00"
 }
