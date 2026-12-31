@@ -4596,8 +4596,10 @@
       "url": "https://www.518.com.tw/job-GROlmg.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "存在津貼／輪調／培訓等條件，待人工複核",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-GxrMoa.html",
@@ -4610,8 +4612,10 @@
       "url": "https://www.518.com.tw/job-G8Awl9.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "存在津貼／輪調／培訓等條件，待人工複核",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-LDvPW6.html",
@@ -4652,15 +4656,19 @@
       "url": "https://www.518.com.tw/job-GRY7WD.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-G0PPQ2.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-yOPRJE.html",
@@ -4680,15 +4688,19 @@
       "url": "https://www.518.com.tw/job-GRzoon.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-GWPZkx.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-yOvKAE.html",
@@ -4701,8 +4713,10 @@
       "url": "https://www.518.com.tw/job-G0ggxn.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-NJD6J4.html",
@@ -4736,22 +4750,28 @@
       "url": "https://www.518.com.tw/job-GRXrY0.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-GVQ18X.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-GZ8YW3.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-yElQx5.html",
@@ -4771,8 +4791,10 @@
       "url": "https://www.518.com.tw/job-GQdx27.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-yOvjaE.html",
@@ -4820,8 +4842,10 @@
       "url": "https://www.518.com.tw/job-G8qD1l.html",
       "status": "pending",
       "first_seen": "2026-12-31",
-      "reason": "雇主頁發現職缺連結",
-      "source": "來源連結"
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "source": "來源連結",
+      "grade": "D",
+      "checked": "2026-12-31"
     },
     {
       "url": "https://www.518.com.tw/job-GxQE1J.html",
@@ -4867,6 +4891,265 @@
     },
     {
       "url": "https://www.518.com.tw/job-y2Q8Qp.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-G85kmr.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-y29VQA.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yeqxQ6.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-N6RZOv.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GVJ1YV.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-NP40xA.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-NAAQb6.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yllbjz.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GKA6K3.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-ywkOQY.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GKz77j.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-Lk81xW.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yd7la4.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yB3E7r.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yYnoBp.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LkXwX7.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GRYmPj.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-ylQvWz.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LgE7xr.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GRXn8n.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GokxbX.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GVjb5V.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-Gxd2Rw.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-NqrdWK.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LkjPk5.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GpbaaP.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LrrpA6.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yMYkPp.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-GaQq9e.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-ynQlMR.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LgBmwQ.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-yw2Q6e.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LgaE2B.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-NPp0Yw.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-LXMnJq.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-N4Q66X.html",
+      "status": "pending",
+      "first_seen": "2026-12-31",
+      "reason": "雇主頁發現職缺連結",
+      "source": "來源連結"
+    },
+    {
+      "url": "https://www.518.com.tw/job-N6Q447.html",
       "status": "pending",
       "first_seen": "2026-12-31",
       "reason": "雇主頁發現職缺連結",
@@ -5347,26 +5630,26 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/132459981/": {
-      "last_checked": "2026-12-27T13:30:29.956960+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "fb25532b9c241637c2d061c817f743c23e7340f66a55e11a7259f72ead908511",
+      "hash": "ab98a75b1477bbb94a65b41e369abf07c76e57e82529ba722df308d84c59c0a3",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/132460013/": {
-      "last_checked": "2026-12-28T00:55:15.362539+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "f41ed4c20ad9c7229e524de19416c9524c3b18d58d015d767201ded17b0931ae",
+      "hash": "10be18a7afd4bbd635466ad57cce7734889367db4a9ad8358a7abdd95ec1429a",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/132465344/": {
-      "last_checked": "2026-12-28T00:55:15.362539+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "7b3655e9ae98dd22e798f41a0189bcb56c59a2d9e1863f31c3f25b8032c9e1f6",
+      "hash": "a1fda02ebc715f49084e8eb1bfd8fda82dfc5c8ae5e83828f0a8506325faf403",
       "changed_since": null,
       "grade": "D"
     },
@@ -6183,63 +6466,63 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/92268626/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "f097a9676ce3c0053912d281d374717b36a71b5254d8d57106de65dc3362e961",
+      "hash": "59e4b9a750cd05f3a1a7fbf4b9a922468b660dc0eaf9ab14d826dd46da622918",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/92269007/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "88b9e8f3ab766f3dd9ab2ef6b5e7c1d7c30c9ab2968c693717fd412787bc7621",
+      "hash": "c5c18d1003ca4f05d115c052c69f146250777b396fad5c8780e8da24365fd699",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/92269883/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "78ad5b854f91629f83140ec76103e1b31a7c402ff53d17ab46580a0ad84ad2da",
+      "hash": "e2ffc8797d66a195a8efa3b0d645c53314751b19abc0add3c7787ce5e56f63b9",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/97360492/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "cebe4c3a4f7bab5761754eef80c5c0a0881f4cd92190fc2cc04d41a34b16fb7d",
+      "hash": "0b67f407c1f970caa69c574e7f162bfdd635bf99470c411b78e9b3ea33a346de",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/97360624/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "249b2c5810cc98fee8d7a33fe1605e632aa724964b2447d1965615d39908d434",
+      "hash": "45dc69adb6338c76156c54386be37ac9136a92764d177e47b45f4b7df1cf4e3d",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/97360729/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "e68a99900964349ef7af5cedcda068b987cb430e132f437bb613dc4c59c55ce1",
+      "hash": "4165f5833c2ecddc7abb48f2be6d20d3c465631a6491e9c6f4e6d23a4281e33b",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/97389543/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "2503fb548e8f74a3ab38cc2f488cf41b2340f2c5acaa159d6571034f8565344a",
+      "hash": "be244820d8b6fa8d89df561f794760cbbe24ef45bc8c22406d9123da5c1911b1",
       "changed_since": null,
       "grade": "D"
     },
     "https://www.1111.com.tw/job/97389578": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "error",
       "reason": "HTTP Error 301: Moved Permanently",
       "hash": null,
@@ -6247,10 +6530,10 @@
       "grade": "D"
     },
     "https://www.1111.com.tw/job/97461831/": {
-      "last_checked": "2026-12-26T13:40:45.475114+08:00",
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
       "status": "ok",
       "reason": "非單一結構化職缺（清單／官網需人工）",
-      "hash": "29a1bed815901ba46d6bdff732447b4f644fe06a51d69a514de5b05f5fee15a1",
+      "hash": "727eb4fb981c6a8b846cc56d570c2a195c799a049fe10cc67616daecec023b1c",
       "changed_since": null,
       "grade": "D"
     },
@@ -7469,9 +7752,128 @@
       "hash": "d85e6a755192bc2879e2965fefa5a85d91ec052bdbcc6ef937df18c4ffc04bad",
       "changed_since": null,
       "grade": "D"
+    },
+    "https://www.518.com.tw/job-G0PPQ2.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "f8291777a1434cb787ecde319796f2d71abc9d33ff1503306c5e5b1115b059b7",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-G0ggxn.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "67a3d8ddf4e72dba3f94b294a391afe3c4879cb5cfc70f1a701548eddf090a08",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-G8Awl9.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "存在津貼／輪調／培訓等條件，待人工複核",
+      "hash": "630592b88d149765faf590f3779ed0c8e494c65ea2c3c55d29bf9b1c37f546e0",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-G8qD1l.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "bbb0ec443bc49b9fbc9dc711cfb2d66afc54aa95361daaa35a4b64ca6d3d8430",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GQdx27.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "7be6eb6f411df951becc2a0629b866205d9c5f197609c1d6e9020ae01426e846",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GROlmg.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "存在津貼／輪調／培訓等條件，待人工複核",
+      "hash": "7367f56a1a68c2ca00f939aa2267c5071d7b4f8ad22643551dc529a69655810b",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GRXrY0.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "187bc934afeddaf339660904f9b4032af2c443f569505fb3fddcc7e826b9c4ea",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GRY7WD.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "9324c13304687f5143071f1f6a9834fb822b41c88320b928a60e94f48b34b765",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GRzoon.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "541ade0755ba428357adcf3852415613dba7463a03a3d0fdefc2e1478e8e0940",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GVQ18X.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "7a06d170cf5a76a0a94ca5abf919daa9f89f0d14f642ccfc61c56688e2c9e170",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GWPZkx.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "b3acfbdedb0a3660366a388d6090099a9da06b13c591b5c34f00e8b32717ee5b",
+      "changed_since": null,
+      "grade": "D"
+    },
+    "https://www.518.com.tw/job-GZ8YW3.html": {
+      "last_checked": "2026-12-31T14:02:08.270172+08:00",
+      "status": "ok",
+      "reason": "品牌／門市職務未唯一確認（僅標題辨認）",
+      "hash": "199804b0f4251d71456d454dafe1e89c1f5ebd6d43536358696f2dcbb96c1a48",
+      "changed_since": null,
+      "grade": "D"
     }
   },
   "runs": [
+    {
+      "at": "2026-12-31T14:02:08.270172+08:00",
+      "mode": "每日核心",
+      "source_count": 24,
+      "known_sources": 156,
+      "inbox_received": 0,
+      "inbox_present": true,
+      "inbox_error": "",
+      "new_leads": 37,
+      "rejected_inbox": 0,
+      "verified": 0,
+      "new_rows": 0,
+      "changes": 0,
+      "errors": 1,
+      "status": "partial",
+      "inbox_generated": "",
+      "lead_grades": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 686
+      }
+    },
     {
       "at": "2026-12-31T01:38:40.786798+08:00",
       "mode": "每日核心",
@@ -7857,5 +8259,5 @@
   ],
   "changes": [],
   "version": 7,
-  "updated_at": "2026-12-31T01:38:40.786798+08:00"
+  "updated_at": "2026-12-31T14:02:08.270172+08:00"
 }
